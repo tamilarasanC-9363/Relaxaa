@@ -1,0 +1,6 @@
+streamlit
+bcrypt
+yagmail
+matplotlib
+python-dotenv
+google-generativeai
